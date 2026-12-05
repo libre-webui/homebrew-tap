@@ -9,8 +9,8 @@
 #   brew install --cask libre-webui/tap/libre-webui-desktop
 
 cask "libre-webui-desktop" do
-  version "0.46.1"
-  sha256 "50af4f3da36843255bac523769abfe84f2e1324a1d32662bd4dc55c12fbf83ff"
+  version "0.46.2"
+  sha256 "e66a5841d504a253bd7a26710d1ee718eed3cb108258828a715e3ddca0f57aae"
 
   # Releases up to 0.26.0 predate the rename to "Libre WebUI Desktop" and
   # ship assets under the old "Frontend" name; the hourly updater rewrites
