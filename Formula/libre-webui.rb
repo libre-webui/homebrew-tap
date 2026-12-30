@@ -11,8 +11,8 @@
 class LibreWebui < Formula
   desc "Open, self-hosted workspace for creating with AI"
   homepage "https://librewebui.org/"
-  url "https://registry.npmjs.org/libre-webui/-/libre-webui-0.47.0.tgz"
-  sha256 "7b3806d31df88fa61c8a42c7704aa9e6adefdb0e7c60d04e7d14bfa74b2abc01"
+  url "https://registry.npmjs.org/libre-webui/-/libre-webui-0.48.0.tgz"
+  sha256 "c52bdc163bc84698ba31351f4a5a1ccd3a99b01e9da4fd14dd8f8cfa66bce541"
   license "Apache-2.0"
   head "https://github.com/libre-webui/libre-webui.git", branch: "main"
 
